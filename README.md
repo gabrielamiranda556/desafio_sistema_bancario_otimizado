@@ -1,4 +1,4 @@
-# Sistema Bancário em Python
+# Sistema Bancário Otimizado em Python
 
 Projeto desenvolvido como parte de um desafio prático de Python, com o objetivo de simular operações básicas de um sistema bancário utilizando conceitos fundamentais da linguagem.
 
